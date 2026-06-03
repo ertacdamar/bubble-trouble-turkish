@@ -36,7 +36,7 @@ function initLevel(levelIndex) {
   ropes = [];
   powerUps = [];
   bossProjectiles = [];
-  if (levelIndex === 3) {
+  if (levelIndex >= LEVELS.length - 1) {
     boss = new Boss(W, GROUND_Y);
     gameState = STATE.BOSS;
   } else {
